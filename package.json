@@ -1,0 +1,46 @@
+{
+  "name": "moneta-complementare",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "^0.400.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.4",
+    "postcss": "8.4.39",
+    "autoprefixer": "10.4.19",
+    "typescript": "5.5.2",
+    "@types/node": "20.14.9",
+    "@types/react": "18.3.3"
+  }
+}
+Usa il codice con cautela.
+4. Tocca il pulsante verde Commit changes... (in alto a destra o in fondo) e poi tocca di nuovo il pulsante verde Commit changes nella finestra di conferma che appare.
+Dimmi Fatto appena hai salvato package.json, così ti do il File 2!
+Le risposte dell'AI potrebbero contenere errori. Scopri di più
+
+File 2
+
+Perfetto! Ora creiamo il File 2 (tailwind.config.js) che serve per dare al portale lo stile moderno e pulito:
+
+Passaggi per il File 2 (tailwind.config.js)
+
+1. Nella pagina del tuo progetto moneta-complementare su GitHub, tocca il pulsante Add file (o il segno + accanto a Go to file) e poi tocca Create new file.
+2. Nella casella Name your file... scrivi esattamente tailwind.config.js (tutto minuscolo).
+3. Tocca lo spazio grande sotto e incolla questo testo:
+javascript
+module.exports = {
+  content: ["./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+};
